@@ -2,6 +2,10 @@
   <img src="CarvusMotion.png" alt="CarvusMotion logo" width="180">
 </p>
 
+<p align="center">
+  <img src="Carvus.png" alt="CarvusMotion wordmark" width="150">
+</p>
+
 <h1 align="center">CarvusMotion</h1>
 
 <p align="center"><strong>Motion without limits.</strong></p>
