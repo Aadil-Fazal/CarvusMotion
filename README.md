@@ -17,11 +17,19 @@
 <p align="center">
   <a href="https://github.com/Aadil-Fazal/CarvusMotion/releases/download/v0.7.6/CarvusMotion-Setup.dmg"><strong>Download for macOS</strong></a>
   ·
-  <a href="https://github.com/Aadil-Fazal/CarvusMotion/releases/tag/v0.7.6">Release and checksum</a>
+  <a href="https://github.com/Aadil-Fazal/CarvusMotion/releases/tag/v0.7.6">Release notes and checksum</a>
 </p>
 
 <p align="center">
-  <img src="readme-media/opening.gif" alt="Animated introduction to CarvusMotion" width="960">
+  <img src="readme-media/motion-banner.gif" alt="Motion design on Mac. The preview slides between the CarvusMotion timeline and 3D scene editor." width="880">
+</p>
+
+<p align="center">
+  <a href="#explore-the-workspace">Explore the workspace</a>
+  ·
+  <a href="#guided-walkthrough">Follow the walkthrough</a>
+  ·
+  <a href="#gallery">View the gallery</a>
 </p>
 
 ## Overview
@@ -35,6 +43,12 @@ CarvusMotion brings together visual layers, sound, and 3D elements in a single M
 - [Browse the gallery](#gallery)
 - [Troubleshoot installation](#troubleshooting)
 - [Read common questions](#common-questions)
+
+### Watch the introduction
+
+<p align="center">
+  <img src="readme-media/opening.gif" alt="Animated introduction to CarvusMotion" width="720">
+</p>
 
 ## Download and install
 
@@ -338,7 +352,7 @@ Choose an example from the gallery and use the supplied sample project to try it
 
 ### Where did the animations on this page come from?
 
-The opening GIF is the supplied CarvusMotion introduction. The setup, workspace, and scene previews crossfade between pairs of gallery images. Open the stills in the gallery to inspect them at full resolution.
+The motion banner slides between two views of the editor. The opening GIF is the supplied CarvusMotion introduction. The setup, workspace, and scene previews crossfade between pairs of gallery images. Open the stills in the gallery to inspect them at full resolution.
 
 ### Where should I report an issue?
 
@@ -362,6 +376,7 @@ Mention whether the download completed, whether the checksum matched, and whethe
 | `CarvusMotion.png` | App icon at the top of this page |
 | `Carvus.png` | CarvusMotion wordmark below the icon |
 | `1.png`–`6.png` | Full-size gallery images |
+| `readme-media/motion-banner.gif` | Animated banner with two views of the editor |
 | `readme-media/opening.gif` | Animated introduction |
 | `readme-media/setup-preview.gif` | Artwork and installer preview |
 | `readme-media/workspace-preview.gif` | Editing workspace preview |
