@@ -5,9 +5,6 @@
 # Local workspace and website assets
 /Files/
 /website/
-/readme-media/
-/[1-6].png
-/CarvusMotion.png
 
 # Upload the installer and checksum as GitHub Release assets.
 /CarvusMotion-Setup.dmg
